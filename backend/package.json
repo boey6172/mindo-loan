@@ -1,0 +1,20 @@
+{
+  "name": "mindo-loan-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test src/services/loanComputation.test.js src/services/payments.test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "pg": "^8.13.1",
+    "sequelize": "^6.37.5"
+  }
+}
